@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Understanding Font Formats</title>
+
+  <style>
+    /* Font Face */
+    @font-face {
+      font-family: 'ChunkFiveRegular';
+      src: url('fonts/chunkfive.eot');
+      src: url('fonts/chunkfive.eot?#iefix') format('embedded-opentype'),
+           url('fonts/chunkfive.woff') format('woff'),
+           url('fonts/chunkfive.ttf') format('truetype'),
+           url('fonts/chunkfive.svg#ChunkFiveRegular') format('svg');
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    h1 {
+      font-family: 'ChunkFiveRegular', sans-serif;
+      color: #777;
+    }
+
+    .code-box {
+      background: #eee;
+      padding: 20px;
+      border-left: 6px solid #ff4081;
+      font-family: monospace;
+      white-space: pre-line;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+    }
+
+    th, td {
+      border-bottom: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      color: #ff4081;
+    }
+
+    .dot {
+      width: 12px;
+      height: 12px;
+      background: #ff4081;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .text-section {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+    }
+
+    .text-box {
+      width: 50%;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Understanding Font Formats</h1>
+
+  <table>
+    <tr>
+      <th>Browser</th>
+      <th>EOT</th>
+      <th>WOFF</th>
+      <th>TTF / OTF</th>
+      <th>SVG</th>
+    </tr>
+    <tr>
+      <td>Chrome 6+</td>
+      <td></td>
+      <td><span class="dot"></span></td>
+      <td><span class="dot"></span></td>
+      <td><span class="dot"></span></td>
+    </tr>
+    <tr>
+      <td>Firefox 3.6+</td>
+      <td></td>
+      <td><span class="dot"></span></td>
+      <td><span class="dot"></span></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>IE 5–8</td>
+      <td><span class="dot"></span></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>IE 9+</td>
+      <td><span class="dot"></span></td>
+      <td><span class="dot"></span></td>
+      <td><span class="dot"></span></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Safari 3.1+</td>
+      <td></td>
+      <td></td>
+      <td><span class="dot"></span></td>
+      <td><span class="dot"></span></td>
+    </tr>
+  </table>
+
+  <div class="text-section">
+    <div class="text-box">
+      <p>
+        
+      </p>
+    </div>
+
+    <div class="text-box">
+      <p>
+        
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>

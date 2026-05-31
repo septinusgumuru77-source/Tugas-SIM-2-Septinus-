@@ -1,0 +1,105 @@
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Box Shadow</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background-color: #f8f8f8;
+        padding:20px;
+    }
+
+    .container{
+        display:block;
+        text-align: center;
+    }
+
+    .code-box{
+        background:white;
+        padding:20px;
+        width:500px;
+    }
+
+    .code-box h3{
+        background:#ff4f8b;
+        color:rgb(255, 255, 255);
+        display:inline-block;
+        padding:5px 15px;
+        margin-bottom:15px;
+    }
+
+    pre{
+        color:#ff4f8b;
+        font-size:14px;
+        line-height:1.8;
+    }
+
+    .result{
+        margin-top:20px;
+        display:grid;
+        grid-template-columns:repeat(3,100px);
+        gap:20px;
+    }
+
+    .box{
+        width:80px;
+        height:80px;
+        background:#f8f8f8;
+    }
+
+    .one{
+        box-shadow:-5px -5px #777;
+    }
+
+    .two{
+        box-shadow:5px 5px 5px #777;
+    }
+
+    .three{
+        box-shadow:5px 5px 5px 5px #777;
+    }
+
+    .four{
+        box-shadow:0 0 10px #777;
+    }
+
+    .five{
+        box-shadow:inset 0 0 10px #777;
+    }
+
+    .text-box{
+        width:300px;
+        font-size:14px;
+        line-height:1.8;
+        color:#555;
+    }
+
+    .pink{
+        color:#ff4f8b;
+        font-weight:bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="code-box">
+        <pre>
+
+        </pre>
+    </div>
+        <pre>
+        <div class="result">
+            <div class="box one"></div>
+            <div class="box two"></div>
+            <div class="box three"></div>
+            <div class="box four"></div>
+            <div class="box five"></div>
+        </div>
+        </pre>
+</div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MP3 Player</title>
+
+        <head>
+            <body>
+
+                <audio controls>
+                    <source src="audio/test.mp3" type="audio/mpeg">
+                    
+                </audio>
+        <script type="text/javascript" 
+        src="http://ajax.googleapis.com/ajax/libs/swfobject/2.2/swfobject.js">
+        </script>
+        <script type="text/javascript"> 
+        var flashvars = {};
+        var params = {mp3: "audio/test-audio.mp3"};
+
+        swfobject.embedSWF( 
+            "flash/player_mp3_1.0.0.swf",
+             "music-player",
+              "200",
+               "20",
+             "8.0.0",
+             false,
+             flashvars,
+             params
+            );
+            
+            </script>
+    </head>
+    <body>
+        <div id="music-player">
+            
+        </div>
+    </body>
+</html>

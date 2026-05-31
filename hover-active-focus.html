@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hover Active Fokus</title>
+
+        <style>
+
+            body{font-family: Arial, sans-serif; padding: 40px;}
+
+            /* STYLE INPUT */
+            input{padding: 6px 12px 6px 12px;
+                 border: 1px solid #665544;
+                font-size: 16px;}
+
+            /* BUTTON STYLE */
+            input.submit{background-color: #665544; 
+                color: #ffffff; 
+                cursor: pointer;}
+
+            /* HOVER EFFECT */
+            input.submit:hover {background-color: #665544;}
+
+            /* ACTIVE EFFECT */
+            input.submit:active {background-color: chocolate;}
+
+            /* TEXT INPUT */
+            input.text{color: #cccccc;}
+
+            /* FOCUS EFFECT */
+            input.text:focus {color: #665544;
+                 border: 1px solid #665544; 
+                outline: none;}
+
+            </style>
+    </head>
+    <body>
+
+        <form>
+
+            <input type="text"
+                    class="text"
+                    placeholder="Enter email address..."/>
+
+            <input type="submit"
+                    class="submit"
+                    value="submit"/>
+
+        </form>
+    </body>
+</html>
